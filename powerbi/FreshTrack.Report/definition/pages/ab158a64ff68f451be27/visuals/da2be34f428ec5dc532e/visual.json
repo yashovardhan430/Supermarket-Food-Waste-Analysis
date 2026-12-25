@@ -1,0 +1,115 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "da2be34f428ec5dc532e",
+  "position": {
+    "x": 640,
+    "y": 150,
+    "width": 620,
+    "height": 540,
+    "z": 790,
+    "tabOrder": 790
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "priority"
+                }
+              },
+              "queryRef": "Expiry.priority"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "store"
+                }
+              },
+              "queryRef": "Expiry.store"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "product"
+                }
+              },
+              "queryRef": "Expiry.product"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "batch"
+                }
+              },
+              "queryRef": "Expiry.batch"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "expiry"
+                }
+              },
+              "queryRef": "Expiry.expiry"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "Stock units"
+                }
+              },
+              "queryRef": "Expiry.Stock units"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "Stock value INR"
+                }
+              },
+              "queryRef": "Expiry.Stock value INR"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

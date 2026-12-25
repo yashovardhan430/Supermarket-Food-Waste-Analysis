@@ -1,0 +1,1 @@
+CREATE TABLE inventory(day text,store text,product text,category text,batch text,supplier text,expiry text,cost numeric(14,2),price numeric(14,2),opening integer,received integer,sold integer,discounted integer,discount_pct numeric(6,2),expired integer,damaged integer,closing integer,days_left integer,PRIMARY KEY(store,product,batch,day));

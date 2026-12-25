@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "f9375109abc394cd6cbc",
+  "position": {
+    "x": 20,
+    "y": 15,
+    "width": 612,
+    "height": 115,
+    "z": 35,
+    "tabOrder": 35
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Purchasing"
+                    }
+                  },
+                  "Property": "Available units"
+                }
+              },
+              "queryRef": "Purchasing.Available units"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

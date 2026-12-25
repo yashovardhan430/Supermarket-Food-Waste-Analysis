@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "f9fd2a96faa568e3692a",
+  "position": {
+    "x": 20,
+    "y": 150,
+    "width": 600,
+    "height": 540,
+    "z": 170,
+    "tabOrder": 170
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Purchasing"
+                    }
+                  },
+                  "Property": "store"
+                }
+              },
+              "queryRef": "Purchasing.store"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Purchasing"
+                    }
+                  },
+                  "Property": "Suggested units"
+                }
+              },
+              "queryRef": "Purchasing.Suggested units"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

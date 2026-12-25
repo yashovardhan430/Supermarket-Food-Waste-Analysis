@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "0e3bc8de442a05be9b50",
+  "position": {
+    "x": 20,
+    "y": 15,
+    "width": 612,
+    "height": 115,
+    "z": 35,
+    "tabOrder": 35
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expiry"
+                    }
+                  },
+                  "Property": "Stock units"
+                }
+              },
+              "queryRef": "Expiry.Stock units"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
